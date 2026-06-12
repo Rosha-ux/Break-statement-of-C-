@@ -57,15 +57,15 @@ using namespace std;
 // }
 
 
-int main() {                          // Print the given number of a digit in a reverse way using while loop.
-    int n = 12345;
+// int main() {                          // Print the given number of a digit in a reverse way using while loop.
+//     int n = 12345;
 
-    while(n > 0);
-    int lastDig = n % 10;
-    n = n/10;
+//     while(n > 0);
+//     int lastDig = n % 10;
+//     n = n/10;
 
-    cout << "reverse last Digit: "<< lastDig << endl;
+//     cout << "reverse last Digit: "<< lastDig << endl;
 
-    return 0;
+//     return 0;
 
-}                            
+// }                            
